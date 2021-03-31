@@ -1,3 +1,3 @@
 # Better ItemFrames
-## prettier.bif.use
-* Default: op
+### prettier.bif.use
+> Default: Op
